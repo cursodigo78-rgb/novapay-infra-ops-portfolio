@@ -40,7 +40,7 @@ a gente tem."
 | O que mostra | Print |
 |---|---|
 | O plano do agente e a minha aprovação | ![plano](01-plan-and-go.png) |
-| Os agentes e o CLAUDE.md no repositório | ![agentes](02-agents.png) |
+| Os agentes no repositório | ![agentes](02-agents.png) |
 | Os comandos somente leitura no servidor legado pelo SSM | ![ssm](03-ssm-commands.png) |
 | O inventário e um cartão do runbook | ![runbook](05-runbook.png) |
 | Os achados ao lado da página de status | ![achados](06-findings-and-status.png) |

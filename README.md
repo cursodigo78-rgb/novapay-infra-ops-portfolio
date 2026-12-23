@@ -3,7 +3,7 @@
 **Papel:** Infrastructure & Operations Engineer · **Stack:** AWS · Claude Code · agentes de IA · AWS Systems Manager ·
 CloudWatch · Linux · Git/GitHub
 
-![Arquitetura da solução](aquitetura.png)
+![Arquitetura da solução](Aquitetura.png)
 
 ## O problema
 Uma plataforma de pagamentos de um cenário real de fintech, implantada na minha própria conta AWS: um app
